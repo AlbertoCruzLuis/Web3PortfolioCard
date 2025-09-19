@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Web3 Portfolio Card
+
+A simple Web3 portfolio dashboard that displays wallet balances, token distribution, and network selection.
+
+## Features
+
+- Display Ethereum wallet transactions using **Etherscan API**
+- Show token distribution in a **pie chart**.
+- Responsive UI with **shadcn/ui** components.
+- Input validation for Ethereum addresses.
+- Skeleton loading while fetching data.
+- Supports multiple networks with chain selector.
 
 ## Getting Started
 
-First, run the development server:
+### 1. Get an Etherscan API Key
+
+You need an Etherscan API key to fetch token balances and transaction data.
+
+1. Sign up or log in at [Etherscan](https://etherscan.io/login)
+2. Navigate to **API-KEYs** in your account dashboard.
+3. Generate a new API key.
+
+### 2. Install Dependencies
 
 ```bash
-npm run dev
+pnpm install
 # or
-yarn dev
+npm install
 # or
-pnpm dev
-# or
-bun dev
+yarn
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Usage
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Enter your Ethereum wallet address in the Wallet Address input.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Select the network using the Chain Selector dropdown.
 
-## Learn More
+View your token balances and distribution chart.
 
-To learn more about Next.js, take a look at the following resources:
+Invalid addresses will show an error message, preventing API calls.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Tech Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Next.js
+- React & TypeScript
+- wagmi for Web3 wallet integration
+- viem for Ethereum utilities (like address validation)
+- shadcn/ui for UI components
+- recharts for charts
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
